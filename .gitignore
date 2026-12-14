@@ -1,0 +1,14 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local n8n data if you ever switch to a bind mount
+.n8n/
+n8n_data/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.log
